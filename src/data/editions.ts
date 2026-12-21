@@ -41,7 +41,7 @@ export const INTERNAL_AVATAR_ART = '/src/assets/images/internal_boy_avatar_17978
 // Exact 32 videos preserved from the original Internal X Cheats HTML file.
 export const INTERNAL_VIDEOS: VideoResource[] = [
 
-  { episode: 1, id: 'M48tRpOxYVM', title: 'Particles Effect', category: 'ui', url: 'https://shrinkme.click/PARTICLES-EFFECT' }
+  { episode: 1, id: 'M48tRpOxYVM', title: 'Particles Effect', category: 'ui', url: 'https://shrinkme.click/PARTICLES-EFFECT' },
   { episode: 2, id: '9RZJCP2wMiw', title: 'Female Voice', category: 'ui', url: 'https://shrinkme.click/FEMALE-VOICE' },
   { episode: 3, id: 'G0lw3zslQGU', title: 'Keybinding', category: 'tools', url: 'https://shrinkme.click/KEYBINDING' },
   { episode: 4, id: '1rroRv8v-UE', title: 'Notification System', category: 'ui', url: 'https://shrinkme.click/NOTIFICATION' },
