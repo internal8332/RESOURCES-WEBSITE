@@ -69,9 +69,8 @@ export const INTERNAL_VIDEOS: VideoResource[] = [
   { episode: 27, id: '9h-G5JsWWB4', title: 'How to Dump', category: 'tools', url: 'https://shrinkme.click/HOW-TO-DUMP' },
   { episode: 28, id: 'DKV_grZYgYc', title: 'Offsets Guide', category: 'tools', url: 'https://shrinkme.click/OFFSETS' },
   { episode: 29, id: 'bbwDzSWR1MA', title: 'IDA Pro Setup', category: 'tools', url: 'https://shrinkme.click/IDA-PRO' },
-  { episode: 30, id: 'vzqfVA582v4', title: 'Aimbot OB54', category: 'aimbot', url: 'https://shrinkme.click/AIMBOT-OB54' },
-  { episode: 31, id: 'bOkFLpfWkH0', title: 'Aimbot AI v2', category: 'aimbot', url: 'https://shrinkme.click/AIMBOTAI' },
-  { episode: 32, id: 'x-Xx8ikMAaI', title: 'Aimbot OB55', category: 'aimbot', url: 'https://shrinkme.click/AIMBOT-OB55' },
+  { episode: 30, id: 'bOkFLpfWkH0', title: 'Aimbot AI v2', category: 'aimbot', url: 'https://shrinkme.click/AIMBOTAI' },
+  { episode: 31, id: 'x-Xx8ikMAaI', title: 'Aimbot OB55', category: 'aimbot', url: 'https://shrinkme.click/AIMBOT-OB55' },
 ];
 
 // Ananya X Cheats videos
