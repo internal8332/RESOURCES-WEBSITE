@@ -93,7 +93,7 @@ export const EDITIONS: Record<EditionId, EditionConfig> = {
       'Browse the Ananya X Cheats tutorial library with instant YouTube playback and direct resource links for every episode.',
     gateGreeting:
       'Welcome to the Ananya X Cheats community. Subscribe to the YouTube channel below to unlock this edition.',
-    youtubeChannelUrl: 'https://www.youtube.com/@internalxcheat?sub_confirmation=1',
+    youtubeChannelUrl: 'https://youtube.com/@ananyaxche4ts?sub_confirmation=1',
     discordUrl: 'https://discord.gg/3JvJSsJkh7',
     cardImage: ANANYA_CARD_ART,
     heroImage: ANANYA_HERO_ART,
@@ -114,7 +114,7 @@ export const EDITIONS: Record<EditionId, EditionConfig> = {
       'Browse the complete Internal X Cheats tutorial library with instant YouTube playback and direct resource links for every episode.',
     gateGreeting:
       'Welcome to the Internal X Cheats community. Subscribe to the YouTube channel below to continue.',
-    youtubeChannelUrl: 'https://www.youtube.com/@internalxcheat?sub_confirmation=1',
+    youtubeChannelUrl: 'https://youtube.com/@ananyaxche4ts?sub_confirmation=1',
     discordUrl: 'https://discord.gg/3JvJSsJkh7',
     cardImage: INTERNAL_CARD_ART,
     heroImage: INTERNAL_HERO_ART,
