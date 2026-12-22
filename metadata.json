@@ -1,0 +1,6 @@
+{
+  "name": "Internal & Ananya X Cheats",
+  "description": "Blue-themed Alya edition dual video and resources hub featuring Internal X Cheats and Ananya X Cheats with YouTube verification flow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
