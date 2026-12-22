@@ -72,7 +72,7 @@ export const INTERNAL_VIDEOS: VideoResource[] = [
 
 // Ananya X Cheats videos
 export const ANANYA_VIDEOS: VideoResource[] = [
-  { episode: 1, id: 'Q3eHvyRbcsU', title: 'Episode 01', category: 'aimbot', url: 'https://shrinkme.click/AIMBOT-OB56' },
+  { episode: 1, id: 'Q3eHvyRbcsU', title: 'Ep 01 RAR:GG', category: 'aimbot', url: 'https://shrinkme.click/AIMBOT-OB56' },
 ];
 
 export const EDITIONS: Record<EditionId, EditionConfig> = {
